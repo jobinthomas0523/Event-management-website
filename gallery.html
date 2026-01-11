@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+     <!-- favicon -->
+     <link rel="icon" href="./images/logo.jpeg">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Tailwind -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.0/flowbite.min.js"></script>
+
+     <style>
+        .header-img {
+            background-image: url(https://eventsmanagementkerala.com/wp-content/uploads/2023/07/insta.webp);
+            background-position: center;
+            background-size: cover;
+        }
+
+    </style>
+</head>
+<body>
+       <!-- Header -->
+        <header class="bg-purple-950 shadow-md sticky top-0 z-1">
+      <div class="mx-10">
+        <div class="flex justify-between items-center py-4">
+          <!-- Logo -->
+          <div class="flex">
+              <img src="./images/logo.jpeg" width="40px" height="40px" alt="" class="rounded-full">
+              <a href="#" class="text-2xl font-bold text-white ms-4">Spark & story</a>
+          </div>
+
+          <!-- Navigation -->
+          <button data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-dropdown" aria-expanded="false">
+              <span class="sr-only">Open main menu</span>
+              <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+          </button>
+          <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
+            <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+              <li>
+                <a href="home.html" class="block py-2 px-3 text-white hover:text-purple-300 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a>
+              </li>
+              <li>
+                <a href="about.html" class="block py-2 px-3 text-white hover:text-purple-300 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">About</a>
+              </li>
+              <li>
+                  <button id="dropdownNvbarButton" data-dropdown-toggle="dropdownNavbar" class="flex items-center justify-between w-full py-2 px-3 rounded text-white font-medium text-heading md:w-auto hover:bg-neutral-tertiary hover:text-purple-300 md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0">
+                    Services 
+                    <svg class="w-4 h-4 ms-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"/></svg>
+                </button>
+                <!-- Dropdown menu -->
+                <div id="dropdownNavbar" class="z-10 hidden bg-purple-300 border border-white border-default-medium rounded-base shadow-lg w-44">
+                    <ul class="p-2 text-sm text-body font-medium" aria-labelledby="dropdownNvbarButton">
+                      <li>
+                        <a href="wedding-planners.html" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">wedding Planners</a>
+                      </li>
+                      <li>
+                        <a href="music &entertainment.html" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">Music & Entertainment</a>
+                      </li>
+                      <li>
+                        <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">Destination Wedding in kerala</a>
+                      </li>
+                      <li>
+                        <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">Corporate Event Management</a>
+                      </li>
+                    </ul>
+                </div>
+              </li>
+              <li>
+                <a href="venues.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white hover:text-purple-300">Venues</a>
+              </li>
+              <li>
+                <a href="gallery.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white hover:text-purple-300">Gallery</a>
+              </li>
+              <li>
+                <a href="contactus.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white hover:text-purple-300">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="d-flex justify-content-around">
+              <a href="booking.html"><i class="fa-solid fa-address-book fa-beat-fade text-purple-400"></i></a>
+              <a href="login.html"><i class="fa-solid fa-user mx-3 fa-beat-fade text-purple-400"></i></a>
+              <a href="registration.html"><i class="fa-solid fa-address-card mx-3 fa-beat-fade text-purple-400"></i></a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- whatsapp fixed -->
+    <div class="fixed bottom-0 right-0 p-3 text-4xl">
+      <i class="fa-brands fa-whatsapp" style="color: #04672f;"></i>
+    </div>
+    <!-- banner -->
+    <section>
+        <div class="header-img h-[620px]  border-b border-white bg-black text-white relative bg-blend-light z-0">
+            <!-- overlay -->
+            <div class="absolute inset-0 bg-black/60 z-0"></div>
+            <div class="absolute left-20 top-100 w-xl banner-anime">
+                <h1 class="text-4xl font-bold my-3">Photo Gallery of Spark & Story</h1>
+                
+            </div>
+        </div>
+
+    </section>
+
+    <!-- heading -->
+    <div class=" max-w-6xl mx-auto justify-around my-2 p-4">
+      <h1 class="text-4xl font-bold text-purple-900 mb-4">Photos Gallery of Spark & story</h1>
+      <p class="text-purple-700 text-justify">Spark & story Events always prioritizes the satisfaction of our clients in Kerala. We are particularly delighted to work with the Malayalee community, bringing joy from the heart. Here are some photos of our recent work in Kerala that we would like to share with you.
+
+Please note that we have only showcased a few photos here due to our company policy limitations. However, if you wish to explore our extensive collection, which includes our latest designs, decorations, wedding dance videos, other entertainment, recent wedding photos, and new trends in decorations and other event aspects, kindly contact us or send us a message on WhatsApp or Gmail. We have a dedicated team available to promptly respond to your inquiries, provide additional photos, and address any clarifications you may have. So, don’t hesitate; send us a message now!</p>
+    </div>
+
+   <!-- photo gallery section -->
+
+    <div class="max-w-6xl mx-auto p-4">
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+    
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/10/IMG_20231010_101609_331.jpg" class="w-full h-full object-cover rounded-lg grid" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/08/Kerala-Haldi-stage-decoration-wedding.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/08/Germen-transparent-tent-wedding-events-Kerala%E2%80%8B.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/08/kerala-christian-wedding-rituals-and-procedur.webp" class="w-full h-full object-cover rounded-lg" />
+
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/06/cinimatic-dance111.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/07/wedding-dance-222.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/07/family-table-3.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/07/family-table-3.webp" class="w-full h-full object-cover rounded-lg" />
+
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/10/wedding-stage-decoration-in-kerala-out-door-wedding.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/10/Event-management-in-Kerala.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/10/342066241_808106290744158_4973728954059401482_n.jpg" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/10/Wedding-stage-decoration-Kerala.webp" class="w-full h-full object-cover rounded-lg" />
+
+
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/05/beautiful-photozone-with-big-wreath-decorated-with-greenery-roses-centerpiece-candles-sides-garland-hanged-trees.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2022/09/120194784-3326284494132901-5082331046715279958-o_15_185637-162346919663970.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/06/pexels-jonathan-borba-12031178-e1685952702467.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2022/09/wedding2.webp" class="w-full h-full object-cover rounded-lg" />
+   
+
+
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/10/Destiantion-wedding-Trivandrum-Kerala.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/05/wedding-planner-in-Kerala.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/05/wedding-planner-in-Kerala.webp" class="w-full h-full object-cover rounded-lg" />
+    <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/08/kerala-haldi-stage-decoration-weddings.webp" class="w-full h-full object-cover rounded-lg" />
+
+
+
+
+    
+
+  </div>
+      <div class="flex justify-center items-center w-full mt-12 mb-12">
+      <button class="bg-purple-600 text-white px-8 py-2 rounded-full font-semibold hover:bg-purple-700 transition transform hover:scale-105">Load More</button>
+    </div>
+</div>
+
+
+
+<!-- video Section -->
+
+<!-- heading -->
+  <div class=" max-w-6xl mx-auto justify-around my-2 p-4">
+      <h1 class="text-4xl font-bold text-purple-900 mb-4">Video Gallery of Spark & story</h1>
+      <p class="text-purple-700 text-justify">We have only shared a few of our works here due to policy constraints, but there’s so much more to explore! Dive into the world of Spark & story Events by connecting with us directly. Our extensive video collection features the latest trends in event videography, including cinematic wedding films, live stage performances, and engagement highlights. </p>
+    </div>
+
+
+    <!-- videos -->
+    <div class="max-w-6xl mx-auto p-4">
+      <div class="row flex justify-around mb-4">
+        <div class="col">
+          <iframe class="aspect-video" width="542" height="304" src="https://www.youtube.com/embed/hTor-Ed8e50?si=UPws5pOZai-1eZJI" title="Malayali Vietnamese Destination Wedding in Thrissur, Venue - KR Thekkedathu Mana | #1 Kerala Wedding" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        </div>
+        <div class="col">
+          <iframe class="aspect-video" width="542" height="304" src="https://www.youtube.com/embed/3NW_tR-_EMI?si=QUhHnCgclQXsvPYG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="row flex justify-around mb-4">
+        <div class="col">
+          <iframe class="aspect-video" width="542" height="304" src="https://www.youtube.com/embed/aH6LeLH6cek?si=ZUDQFlWLAhjH_6LY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="col">
+          <iframe class="aspect-video" width="542" height="304" src="https://www.youtube.com/embed/SGiV88VMwQ8?si=Bto8keoH3_8lnnQ8" title="Best Traditional Hindu Wedding Kerala | Venue -Club 6 Convention Centre Palakkad, Sruthi &amp; Sathish" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="row flex justify-around mb-4">
+        <div class="col">
+          <iframe class="aspect-video" width="542" height="304" src="https://www.youtube.com/embed/-7d-EeHA_eI" title="Traditional Wedding ceremony , wedding pooja poojari kerala , event management Kerala Thrissur" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="col">
+          <iframe class="aspect-video" width="542" height="304" src="https://www.youtube.com/embed/tN0oQITCgoY?si=6K_UckJmf0Z51WtX" title="Traditional Kerala wedding planning , hindu wedding decoration , kerala  destination wedding planner" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+        </div>
+      <div class="flex justify-center items-center w-full mt-12 mb-12">
+      <button class="bg-purple-600 text-white px-8 py-2 rounded-full font-semibold hover:bg-purple-700 transition transform hover:scale-105">Load More</button>
+    </div>
+</div>
+
+
+<!-- shorts video section -->
+
+<!-- heading -->
+   <div class=" max-w-6xl mx-auto justify-around my-2 p-4">
+      <h1 class="text-4xl font-bold text-purple-900 mb-4">Shorts Video Gallery of Spark & story</h1>
+      <p class="text-purple-700 text-justify">Welcome to Spark & story Event Management’s Shorts Video Gallery! Here, you will discover a curated selection of mesmerizing short videos that capture the essence of our finest events. From enchanting weddings and dynamic live performances to intimate engagements, these shorts offer a quick glimpse of our unparalleled event planning expertise. </p>
+    </div>
+
+    <!-- shorts videos -->
+   <div class="max-w-6xl mx-auto p-4">
+      <div class="row flex justify-around mb-4">
+      <div class="col">
+        <iframe width="350" height="623" src="https://www.youtube.com/embed/SebYfISvYFE" title="Discover the SECRET to a Dreamy Private Beach Wedding in Alappuzha | Venue- Marari Kerala, India" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>  
+      </div>
+      <div class="col">
+        <iframe class="aspect-video" width="350" height="623" src="https://www.youtube.com/embed/3NW_tR-_EMI?si=QUhHnCgclQXsvPYG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="col">
+        <iframe width="350" height="623" src="https://www.youtube.com/embed/BBdvJ9jn-cs" title="event management wedding production" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     </div>
+     <div class="row flex justify-around mb-4">
+      <div class="col">
+        <iframe width="350" height="623" src="https://www.youtube.com/embed/Y_JiJ4WyHbQ" title="Reels 📸 Instagram Sab 🆕 Viral Videos |# VK_ BAVALIYA_VIRAL #shorts #wedding #youtubeshorts #trending" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="col">
+        <iframe width="350" height="623" src="https://www.youtube.com/embed/E28FqlF13Zw" title="Reception Decor Ideas  | Malik Events | Kannur | Kozhikode | Kerala | Event Management | Wedding" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="col">
+        <iframe width="350" height="623" src="https://www.youtube.com/embed/Ity04w0tR4w" title="A Bride’s Priceless Smile | Malik Events | Kerala Wedding | Bridal Entry | Kalyanam | Wedding Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+     </div>
+     <div class="row"></div>
+      <div class="flex justify-center items-center w-full mt-12 mb-12">
+      <button class="bg-purple-600 text-white px-8 py-2 rounded-full font-semibold hover:bg-purple-700 transition transform hover:scale-105">Load More</button>
+    </div>
+   </div>
+
+
+
+   <!-- footer -->
+    <footer class="bg-neutral-primary text-white bg-purple-950">
+        <div class="mx-auto w-full max-w-screen-xl">
+          <div class="flex mt-4 pt-10 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+              <a href="https://www.facebook.com/" class="text-body hover:text-heading">
+                <i class="fa-brands fa-facebook-f text-purple-400"></i>
+                </a>
+                <a href="https://www.youtube.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-youtube text-purple-400"></i>
+                </a>
+                <a href="https://www.instagram.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-instagram text-purple-400"></i>
+                </a>
+                <a href="https://www.linkedin.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-linkedin text-purple-400"></i>
+                </a>
+                <a href="https://www.whatsapp.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-whatsapp text-purple-400"></i>
+                </a>
+            </div>
+            <div class="flex justify-center pt-10">
+              <a href="/" class="flex items-center">
+                <img src="/images/logo.jpeg" class="h-8 me-3 rounded-full" alt="Logo" />
+                <span class="text-white text-2xl font-semibold whitespace-nowrap">Spark & story</span>
+              </a>
+            </div>
+            <div class="pt-10 text-justify max-w-3xl mx-auto">
+              <p>Planning a full event has never been easier! Spark & story Event Management, an ISO 9001:2015 Certified Event Management Company based in Kerala state, India, offers a wide range of services to make your events stress-free and memorable across Kerala. From premium corporate events and destination wedding planning to small-scale birthday parties and private gatherings, you can be sure we have it all covered. With offices in Kochi, Thrissur, Calicut, and Trivandrum, we also specialize in venue selections, booking, and hospitality services. We primarily serve Keralites, Malayalees, and those looking to plan destination events in Kerala. We exclusively operate within Kerala. Whether you are planning a destination wedding event or a local celebration in Kerala, India, Spark & story is here to help.</p>
+            </div>
+          <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Quick Links</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                        <a href="#" class=" hover:text-purple-300">Home</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">about</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Venues</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Photo Gallery</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Services</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Corporate Events</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Wedding Planner</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Music & Entertainment</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Private Parties</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Destination Wedding</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Wedding Photography</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">OTHER LINKS</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Blog</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Testimonials</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Careers</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Privacy Policy</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Cancellation and Refund Policy</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Terms of Service</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Contact Info</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                      <a href="#" class="flex items-start hover:text-purple-300">
+                        <i class="fa-solid fa-location-dot fa-beat-fade text-purple-400 mt-1"></i>
+                        <span class="ml-3">
+                          Spark & story Event Management, T V Center, Kakkanad, Kochi, Kerala 682037
+                        </span>
+                      </a>
+                    </li>
+                    <li class="mb-4">
+                      <a href="#" class="flex items-start hover:text-purple-300">
+                        <i class="fa-solid fa-location-dot fa-beat-fade text-purple-400 mt-1"></i>
+                        <span class="ml-3">
+                          Spark & story Event Management, Flamon Complex, Main Rd, Kuriachira, Thrissur, Kerala 680006
+                        </span>
+                      </a>
+                    </li>
+                    <li class="mb-4">
+                      <a href="#" class="flex items-start hover:text-purple-300">
+                        <i class="fa-solid fa-location-dot fa-beat-fade text-purple-400 mt-1"></i>
+                        <span class="ml-3">
+                          Spark & story Event Management, Door No:VP 22/152ABC, Vazhakkad Panchayath, Oorkadavu, Po, Oorkadav, Akkod, Kozhikode, Kerala 673640
+                        </span>
+                      </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div>
+          <hr class="border-purple-700">
+          <div class="pt-6 max-w-xl mx-auto  font-medium">
+            <div class="flex justify-center items-center space-x-6">
+              <div class="flex items-center">
+                <i class="fa-solid fa-phone fa-beat-fade text-purple-400"></i>
+                <span class="ml-2 text-white">+91-859-001-0011</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fa-solid fa-envelope fa-beat-fade text-purple-400"></i>
+                <span class="ml-2 text-white">Spark&storyeventmanagement@gmail.com</span>
+              </div>
+            </div>
+          </div>
+          <hr class="border-purple-700 mt-4">
+        </div>
+        <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+            <span class="text-sm text-body sm:text-center">© 2023 <a href="https://flowbite.com/">Spark & story</a>. All Rights Reserved.
+            </span>
+          </div>
+        </div>
+    </footer>
+
+    <!-- GSAP common -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+    <!-- scroll trigger -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+    <!-- GSAP SCRIPT -->
+    <script>
+        //ease-inout : power1 to power4, sine,expo
+        //gsap.to : element current state to animate
+        //  /gsap.from: where animate from, backward of gsap.to
+        // / gsap.fromto : start & end
+
+        //.header-img in banner section
+        gsap.from(".header-img h1, .header-img p, .header-img a", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power1.out",
+            stagger: 0.2 //delay between elements 
+        });
+
+        // image animation
+
+        gsap.from(".grid > img", {
+        rotation: 90,   // flat spin
+        duration: 2,
+        ease: "linear",
+        stagger: 0.2
+        });
+        </script>
+
+</body>
+</html>

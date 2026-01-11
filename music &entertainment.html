@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music & Entertainment In Kerala</title>
+    <!-- favicon -->
+     <link rel="icon" href="./images/logo.jpeg">
+    <!-- font awesom -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.0/flowbite.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+
+    <!-- flow bite -->
+    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.js"></script> -->
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+    
+
+    <style>
+        .header-img {
+            background-image: url(https://cdn.pixabay.com/photo/2016/11/22/21/36/audience-1850665_1280.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- Header section -->
+    <header class="bg-purple-950 shadow-md sticky top-0 z-1">
+      <div class="mx-10">
+        <div class="flex justify-between items-center py-4">
+          <!-- Logo -->
+          <div class="flex">
+              <img src="./images/logo.jpeg" width="40px" height="40px" alt="" class="rounded-full">
+              <a href="#" class="text-2xl font-bold text-white ms-4">Spark & story</a>
+          </div>
+
+          <!-- Navigation -->
+          <button data-collapse-toggle="navbar-dropdown" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-dropdown" aria-expanded="false">
+              <span class="sr-only">Open main menu</span>
+              <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+          </button>
+          <div class="hidden w-full md:block md:w-auto" id="navbar-dropdown">
+            <ul class="flex flex-col font-medium p-4 md:p-0 mt-4 border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+              <li>
+                <a href="home.html" class="block py-2 px-3 text-white hover:text-purple-300 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">Home</a>
+              </li>
+              <li>
+                <a href="about.html" class="block py-2 px-3 text-white hover:text-purple-300 bg-brand rounded md:bg-transparent md:text-fg-brand md:p-0" aria-current="page">About</a>
+              </li>
+              <li>
+                  <button id="dropdownNvbarButton" data-dropdown-toggle="dropdownNavbar" class="flex items-center justify-between w-full py-2 px-3 rounded text-white font-medium text-heading md:w-auto hover:bg-neutral-tertiary hover:text-purple-300 md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0">
+                    Services 
+                    <svg class="w-4 h-4 ms-1.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"/></svg>
+                </button>
+                <!-- Dropdown menu -->
+                <div id="dropdownNavbar" class="z-10 hidden bg-purple-300 border border-white border-default-medium rounded-base shadow-lg w-44">
+                    <ul class="p-2 text-sm text-body font-medium" aria-labelledby="dropdownNvbarButton">
+                      <li>
+                        <a href="wedding-planners.html" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">wedding Planners</a>
+                      </li>
+                      <li>
+                        <a href="music &entertainment.html" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">Music & Entertainment</a>
+                      </li>
+                      <li>
+                        <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">Destination Wedding in kerala</a>
+                      </li>
+                      <li>
+                        <a href="#" class="inline-flex items-center w-full p-2 hover:bg-neutral-tertiary-medium hover:text-heading rounded text-white hover:text-purple-700">Corporate Event Management</a>
+                      </li>
+                    </ul>
+                </div>
+              </li>
+              <li>
+                <a href="venues.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white hover:text-purple-300">Venues</a>
+              </li>
+              <li>
+                <a href="gallery.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white hover:text-purple-300">Gallery</a>
+              </li>
+              <li>
+                <a href="contactus.html" class="block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent text-white hover:text-purple-300">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+          
+          <div class="d-flex justify-content-around">
+              <a href="booking.html"><i class="fa-solid fa-address-book fa-beat-fade text-purple-400"></i></a>
+              <a href="login.html"><i class="fa-solid fa-user mx-3 fa-beat-fade text-purple-400"></i></a>
+              <a href="registration.html"><i class="fa-solid fa-address-card mx-3 fa-beat-fade text-purple-400"></i></a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- banner -->
+    <section>
+        <div class="header-img h-[620px]  border-b border-white bg-black text-white relative bg-blend-light z-0">
+            <!-- overlay -->
+            <div class="absolute inset-0 bg-black/60 z-0"></div>
+            <div class="absolute left-20 top-60 w-xl banner-anime">
+                <h1 class="text-4xl font-bold my-3">Music & Entertainment In Kerala</h1>
+                <p class="text-s my-6">If you are trying to spruce up your event, then you must approach Spark &
+                    Stories
+                    Event Management for all your
+                    music and entertainment.
+                    We bring you some of the best in immersive and intriguing experience that will leave your guests
+                    enthralled! From live bands and DJs to mesmerising performers, we have everything you need to make
+                    your
+                    event a truly unforgettable experience.</p>
+                <!-- <hr class="border w-7xl border-1 bg-light px-10 mx-auto"> -->
+                <a href="" class="bg-purple-500 px-4 py-2  border border-white rounded-full mx-1 hover:border-none"><i
+                        class="fa-solid fa-phone-volume mx-1"></i>Talk to Expert
+                </a>
+                <a href="" class="bg-green-500 px-4 py-2 border border-white  rounded-full "><i
+                        class="fa-brands fa-whatsapp mx-1"></i>Whatsapp us
+                </a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- first grid -->
+    <section>
+        <div class="grid grid-cols-1 md:grid-cols-2 p-30 first-grid">
+            <div class="my-10">
+                <h2 class="text-2xl font-semibold mb-3 text-purple-900">Rhythmic beats and vibrant melodies</h2>
+                <p class="text-justify text-md text-purple-700  mb-3 lg:text-lg/7">When it comes to event management, music and
+                    entertainment in
+                    Kerala are like the cherry on top of a perfectly baked cake. They provide the extra bit of flavour
+                    that makes the event truly memorable and enjoyable for all guests.</p>
+                <p class="text-justify text-md text-purple-700 my-3 lg:text-lg/7"><span class="text-purple-900 font-bold">Live music
+                        bands</span> or
+                    solo musicians are a great way to add an element of live performance to the event. Imagine a jazz
+                    band serenading guests as they sip on cocktails or a rock band pumping up the crowd with their
+                    energy and stage presence. Live music can set the tone and create an atmosphere that guests will
+                    never forget.</p>
+                <p class="text-justify text-md text-purple-700 lg:text-lg/7">DJ services are another popular music and entertainment in
+                    Kerala, it is
+                    the best option for events. DJs can play a mix of songs that cater to the guests’ preferences and
+                    get everyone dancing. They can give the celebration a twist when they add their own remixes making
+                    it distinctive. </p>
+            </div>
+            <div class="m-18">
+                <img src="https://eventsmanagementkerala.com/wp-content/uploads/2022/09/34.webp" alt=""
+                    class="w-full h-full">
+            </div>
+
+        </div>
+    </section>
+    <!-- second grid -->
+    <section>
+        <div class="grid grid-cols-1 md:grid-cols-3 bg-yellow-50 h-full my-5 p-30 second-grid">
+            <div class="m-5">
+                <img src="https://eventsmanagementkerala.com/wp-content/uploads/2023/03/Thiruvathirakali_dance_1142-1.webp"
+                    alt="" class="w-full h-[300px] md:h-full">
+            </div>
+            <div class="col-span-2 ">
+                <p class="text-justify text-md text-purple-700  my-3">Comedians can add lightheartedness and lighten up the mood. Comedy
+                    shows are bound to keep the guests
+                    engaged for quite a while. A talented comedian can break the ice and create a relaxed atmosphere
+                    where guests can let loose and enjoy themselves.</p>
+                <p class="text-justify text-md text-purple-700  my-8">Magicians can also be a great addition to an event, especially if
+                    there are children present. A
+                    skilled magician can perform tricks that leave the guests in awe and create a sense of wonder and
+                    magic in the air.
+
+                </p>
+                <p class="text-justify text-md text-purple-700  my-10">An event’s interest doesn’t lie in the occasion by itself because
+                    there are gaps in the actual
+                    formalities. That is why we bring in dancers who can add vitality. Visitors are awestruck when they
+                    watch professional dancers making graceful moves to popular songs.
+
+                </p>
+                <p class="text-justify text-md text-purple-700  my-5">Finally, photo booths are fun. They are meant to capture memories
+                    and create keepsakes for guests to
+                    take home. With fun props and backgrounds, guests can pose for silly or serious photos that they’ll
+                    treasure for years to come.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- third grid -->
+    <section>
+        <div class="grid grid-cols-1 md:grid-cols-1 h-full p-30 my-5 ">
+            <p class="text-justify text-md text-purple-700  my-3">Here are some other things we at <span
+                    class="text-purple-900 font-bold">Spark & Stories Event
+                    Management</span>, Kerala, consider when we provide music and entertainment services:</p>
+            <p class=" text-justify text-md text-purple-700 my-3">Types of Events: Different types of events may require
+                different kinds of music and entertainment in
+                Kerala. For example, a corporate event may require more subtle and sophisticated music, while a party or
+                wedding may require more lively and upbeat music.
+
+            </p>
+            <p class=" text-justify text-md text-purple-700 my-3">Selecting the right music for any event is extremely
+                important. We have to make sure that it fits the
+                occasion and the ambience. Music has the ability to set the mood of the event and that is why it is
+                crucial to select something according to the target audience’s tastes.</p>
+            <p class="text-justify text-md text-purple-700  my-3">DJs are always in high demand, because of their diverse sense of music
+                and mixing. They just keep the
+                party going. Melodia’s expert planners pick someone with enough knowledge, experience and understanding
+                of the overall event.</p>
+            <p class="text-justify text-md text-purple-700  my-3">Lights can enhance the entire look of the occasion. Besides, it also
+                improves the overall atmosphere of
+                the event. We bring in the best technicians to set up the right lighting and audio – they use
+                high-quality and well-configured equipment, so that everything runs smoothly</p>
+
+            <p class="text-justify text-md text-purple-700  my-3">In conclusion, music and entertainment in Kerala are a vital part of
+                event management that can take an
+                occasion from good to great. Whether it’s a live music band, a comedian, or a photo booth, these
+                services add an element of fun and engagement that guests will appreciate and remember for a long time.
+
+                Our event management team will help you identify the purpose of the event and draft objectives in
+                accordance to it. Being a best event planners we will present achievable goals based on the theme of the
+                event in accordance to the budget and motive of the celebration.</p>
+
+
+        </div>
+    </section>
+
+    <!-- Image cards -->
+    <section class="">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-30 justify-items-center ">
+
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-left">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/Thiruvathirakali_dance_1142-1-q5t73vpf1cbezmg398rhza4bg4tpl90k11m1wtsalu.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href=""> Folk Dance In Kerala</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-center">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/Vishnumoorthi-Theyyam-1-q5t6iysoz1oqnytqdpbc0243mhwpbozk5j24i6sn1u.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href="">Theyyam</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-right">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/wp8190780-scaled-q5t6ctwmczacvlql7ju083us0y5g2tmmz5r0q5w5o2.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href=""> Mohiniyattam</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-left">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/maxresdefault-1-q5t6uy8m403cozf1edt3aj8oacu6grkcsuhzs70xpu.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href=""> Best Ganamela Kerala</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-center">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/Margomkali_The_Divine_Steps_2219-q5t5yysbjyb3mnvl6233y3t0lchjjjl62jc6w8g7g2.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href=""> Margamkali</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-right">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/Kathakali_1125-q5t62czc8eydjyy3ciwly8yxtfr9c729vc5ba7f0z6.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href="">Kathakali</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-left">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/Oppana-25102019110845-q5t5urgazmjxpfzepqo6anzsyb7g49wdtqb0mool9u.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href=""> Oppana & Mappilappattu</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-center">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://eventsmanagementkerala.com/wp-content/uploads/elementor/thumbs/831517686f16ccc58c5430a8ca6a4ac0-q5t57t86494w87bjqbj3wyhmsmbt6bsbo4v7sgpn76.webp"
+                        alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href=""> Chenda Melam Kerala</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white max-w-sm border border-gray-200 rounded-lg shadow cards-right">
+                <a href="#">
+                    <img class="rounded-t-lg w-full h-64 object-cover"
+                        src="https://cdn.pixabay.com/photo/2025/01/31/09/52/dj-9372007_1280.jpg" alt="" />
+                </a>
+
+                <div class="p-6 text-center">
+                    <h5
+                        class="mb-4 text-md font-medium text-purple-900 hover:text-[#d4af37] transition-all duration-300">
+                        <a href=""> Dj Water Drum Music</a>
+
+                    </h5>
+
+                    <a href="#"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-purple-600 outline-1 outline-purple-900 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300 ease-in-out">
+                        Learn More
+
+                    </a>
+                    <a href="#" class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-green-500 rounded-full hover:bg-white hover:text-green-500
+       hover:outline hover:outline-1 hover:outline-green-500 transition-all duration-300 ease-in-out">
+                        <i class="fa-brands fa-whatsapp mx-1 text-current group-hover:text-green-500"></i>Whatsapp
+                        Enqyiry
+
+                    </a>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <!-- pagination -->
+    <section>
+        <div class="flex items-center justify-between border-t border-white/10 px-4 py-10 sm:px-6">
+            <div class="flex flex-1 justify-between sm:hidden">
+                <a href="#"
+                    class="relative inline-flex items-center rounded-md border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-gray-200 hover:bg-white/10">Previous</a>
+                <a href="#"
+                    class="relative ml-3 inline-flex items-center rounded-md border border-white/10 bg-white/5 px-4 py-2 text-sm font-medium text-gray-200 hover:bg-white/10">Next</a>
+            </div>
+            <div class="hidden sm:flex sm:flex-1 sm:items-center sm:justify-center">
+                <!-- <div>
+      <p class="text-sm text-gray-300">
+        Showing
+        <span class="font-medium">1</span>
+        to
+        <span class="font-medium">10</span>
+        of
+        <span class="font-medium">97</span>
+        results
+      </p>
+    </div> -->
+                <div>
+                    <nav aria-label="Pagination" class="isolate inline-flex -space-x-px rounded-md">
+                        <a href="#"
+                            class="relative inline-flex items-center rounded-l-md px-2 py-2 text-gray-400 inset-ring inset-ring-gray-700 hover:bg-white/5 focus:z-20 focus:outline-offset-0">
+                            <span class="sr-only">Previous</span>
+                            <svg viewBox="0 0 20 20" fill="currentColor" data-slot="icon" aria-hidden="true"
+                                class="size-5">
+                                <path
+                                    d="M11.78 5.22a.75.75 0 0 1 0 1.06L8.06 10l3.72 3.72a.75.75 0 1 1-1.06 1.06l-4.25-4.25a.75.75 0 0 1 0-1.06l4.25-4.25a.75.75 0 0 1 1.06 0Z"
+                                    clip-rule="evenodd" fill-rule="evenodd" />
+                            </svg>
+                        </a>
+                        <!-- Current: "z-10 text-white focus-visible:outline-2 focus-visible:outline-offset-2 bg-indigo-500 focus-visible:outline-indigo-500", Default: "inset-ring focus:outline-offset-0 text-gray-200 inset-ring-gray-700 hover:bg-white/5" -->
+                        <a href="#" aria-current="page"
+                            class="relative z-10 inline-flex items-center bg-purple-500 px-4 py-2 text-sm font-semibold text-white focus:z-20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">1</a>
+                        <a href="#"
+                            class="relative inline-flex items-center px-4 py-2 text-sm font-semibold text-gray-200 inset-ring inset-ring-gray-700 hover:bg-white/5 focus:z-20 focus:outline-offset-0">2</a>
+                        <a href="#"
+                            class="relative hidden items-center px-4 py-2 text-sm font-semibold text-gray-200 inset-ring inset-ring-gray-700 hover:bg-white/5 focus:z-20 focus:outline-offset-0 md:inline-flex">3</a>
+                        <a href="#"
+                            class="relative inline-flex items-center rounded-r-md px-2 py-2 text-gray-400 inset-ring inset-ring-gray-700 hover:bg-white/5 focus:z-20 focus:outline-offset-0">
+                            <span class="sr-only">Next</span>
+                            <svg viewBox="0 0 20 20" fill="currentColor" data-slot="icon" aria-hidden="true"
+                                class="size-5">
+                                <path
+                                    d="M8.22 5.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L11.94 10 8.22 6.28a.75.75 0 0 1 0-1.06Z"
+                                    clip-rule="evenodd" fill-rule="evenodd" />
+                            </svg>
+                        </a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- whatsapp fixed -->
+    <div class="fixed bottom-0 right-0 p-3 text-4xl">
+        <i class="fa-brands fa-whatsapp" style="color: #04672f;"></i>
+    </div>
+
+    <!-- footer -->
+    <footer class="bg-neutral-primary text-white bg-purple-950">
+        <div class="mx-auto w-full max-w-screen-xl">
+          <div class="flex mt-4 pt-10 sm:justify-center md:mt-0 space-x-2 rtl:space-x-reverse">
+              <a href="https://www.facebook.com/" class="text-body hover:text-heading">
+                <i class="fa-brands fa-facebook-f text-purple-400"></i>
+                </a>
+                <a href="https://www.youtube.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-youtube text-purple-400"></i>
+                </a>
+                <a href="https://www.instagram.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-instagram text-purple-400"></i>
+                </a>
+                <a href="https://www.linkedin.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-linkedin text-purple-400"></i>
+                </a>
+                <a href="https://www.whatsapp.com/" class="text-body hover:text-heading ms-5">
+                  <i class="fa-brands fa-whatsapp text-purple-400"></i>
+                </a>
+            </div>
+            <div class="flex justify-center pt-10">
+              <a href="/" class="flex items-center">
+                <img src="/images/logo.jpeg" class="h-8 me-3 rounded-full" alt="Logo" />
+                <span class="text-white text-2xl font-semibold whitespace-nowrap">Spark & story</span>
+              </a>
+            </div>
+            <div class="pt-10 text-justify max-w-3xl mx-auto">
+              <p>Planning a full event has never been easier! Spark & story Event Management, an ISO 9001:2015 Certified Event Management Company based in Kerala state, India, offers a wide range of services to make your events stress-free and memorable across Kerala. From premium corporate events and destination wedding planning to small-scale birthday parties and private gatherings, you can be sure we have it all covered. With offices in Kochi, Thrissur, Calicut, and Trivandrum, we also specialize in venue selections, booking, and hospitality services. We primarily serve Keralites, Malayalees, and those looking to plan destination events in Kerala. We exclusively operate within Kerala. Whether you are planning a destination wedding event or a local celebration in Kerala, India, Spark & story is here to help.</p>
+            </div>
+          <div class="grid grid-cols-2 gap-8 px-4 py-6 lg:py-8 md:grid-cols-4">
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Quick Links</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                        <a href="#" class=" hover:text-purple-300">Home</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">about</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Venues</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Photo Gallery</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Services</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Corporate Events</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Wedding Planner</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Music & Entertainment</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Private Parties</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Destination Wedding</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Wedding Photography</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">OTHER LINKS</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Blog</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Testimonials</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Careers</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Privacy Policy</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Cancellation and Refund Policy</a>
+                    </li>
+                    <li class="mb-4">
+                        <a href="#" class="hover:text-purple-300">Terms of Service</a>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Contact Info</h2>
+                <ul class="text-body font-medium">
+                    <li class="mb-4">
+                      <a href="#" class="flex items-start hover:text-purple-300">
+                        <i class="fa-solid fa-location-dot fa-beat-fade text-purple-400 mt-1"></i>
+                        <span class="ml-3">
+                          Spark & story Event Management, T V Center, Kakkanad, Kochi, Kerala 682037
+                        </span>
+                      </a>
+                    </li>
+                    <li class="mb-4">
+                      <a href="#" class="flex items-start hover:text-purple-300">
+                        <i class="fa-solid fa-location-dot fa-beat-fade text-purple-400 mt-1"></i>
+                        <span class="ml-3">
+                          Spark & story Event Management, Flamon Complex, Main Rd, Kuriachira, Thrissur, Kerala 680006
+                        </span>
+                      </a>
+                    </li>
+                    <li class="mb-4">
+                      <a href="#" class="flex items-start hover:text-purple-300">
+                        <i class="fa-solid fa-location-dot fa-beat-fade text-purple-400 mt-1"></i>
+                        <span class="ml-3">
+                          Spark & story Event Management, Door No:VP 22/152ABC, Vazhakkad Panchayath, Oorkadavu, Po, Oorkadav, Akkod, Kozhikode, Kerala 673640
+                        </span>
+                      </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div>
+          <hr class="border-purple-700">
+          <div class="pt-6 max-w-xl mx-auto  font-medium">
+            <div class="flex justify-center items-center space-x-6">
+              <div class="flex items-center">
+                <i class="fa-solid fa-phone fa-beat-fade text-purple-400"></i>
+                <span class="ml-2 text-white">+91-859-001-0011</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fa-solid fa-envelope fa-beat-fade text-purple-400"></i>
+                <span class="ml-2 text-white">Spark&storyeventmanagement@gmail.com</span>
+              </div>
+            </div>
+          </div>
+          <hr class="border-purple-700 mt-4">
+        </div>
+        <div class="px-4 py-6 bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+            <span class="text-sm text-body sm:text-center">© 2023 <a href="https://flowbite.com/">Spark & story</a>. All Rights Reserved.
+            </span>
+          </div>
+        </div>
+    </footer>
+
+    <!-- GSAP common -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+    <!-- scroll trigger -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+    <!-- GSAP SCRIPT -->
+    <script>
+        //ease-inout : power1 to power4, sine,expo
+        //gsap.to : element current state to animate
+        //  /gsap.from: where animate from, backward of gsap.to
+        // / gsap.fromto : start & end
+
+        //.header-img in banner section
+        gsap.from(".header-img h1, .header-img p, .header-img a", {
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            ease: "power1.out",
+            stagger: 0.2 //delay between elements 
+        });
+
+        // gsap.from(".first-grid", {
+        //     x: 200,duration: 1.5, ease:"sine.inOut"
+        // });
+
+        //  gsap.from(".second-grid", {
+        //     y: 200,duration: 3, ease:"power1.inOut"
+        // });
+        //   gsap.from(".cards-right", {
+        //     x: 200,duration: 2,rotation:45,delay:1,ease:"power1.inOut"
+        // });
+        //  gsap.from(".cards-left", {
+        //     x: -200,duration: 2,rotation:45,delay:1,ease:"power1.inOut"
+        // });
+        // gsap.from(".cards-center", {
+        //     y: 200,duration: 2,rotation:45,delay:1,ease:"power1.inOut"
+        // });
+        //  gsap.from(".second-gr", {
+        //     x: 200,rotation:90,duration: 2,
+        // });
+
+        // gsap.registerPlugin(ScrollTrigger);
+
+
+        // first-grid section
+        gsap.from(".first-grid > div", {
+            scrollTrigger: {
+                trigger: ".first-grid",//targeting element
+                start: "top 60%" //when element to vieport height 
+            },
+            y: 100,
+            opacity: 0,
+            duration: 2,
+            ease: "power2.out",
+            stagger: 0.2
+        });
+
+        // second-grid section
+        gsap.from(".second-grid > div", {
+            scrollTrigger: {
+                trigger: ".second-grid",
+                start: "top 75%"
+            },
+            x: (i) => i === 0 ? -60 : 70,//left-right distance
+            opacity: 0,
+            duration: 1.2,
+            ease: "power2.out"
+        });
+
+        //   image-card section
+        gsap.from(".cards-left, .cards-center, .cards-right", {
+            scrollTrigger: {
+                trigger: ".cards-left",
+                start: "top 85%"
+            },
+            y: 60,
+            opacity: 0,
+            duration: 1,
+            ease: "sine.inOut",
+            stagger: 0.15 //delay in GSAP
+        });
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>
